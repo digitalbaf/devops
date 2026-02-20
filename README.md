@@ -73,4 +73,17 @@ git checkout -b [new branch name]
 
 git branch to confirm successful creation
 
+once successfully created, commit changes
 
+git add .
+git commit -m "commit name"
+
+then merge back into main
+
+git checkout main
+git merge "branch name"
+
+confirm changes
+git log --oneline --graph
+
+DO THIS EVERY TIME there is a clear separation between the work you did and the work you're doing whether that means every day or multiple times throughout the day if the subject matter changes in a logical way.

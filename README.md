@@ -86,6 +86,10 @@ git merge "branch name"
 confirm changes
 git log --oneline --graph
 
+push to github.com
+
+git push -u origin [branch name]
+
 DO THIS EVERY TIME there is a clear separation between the work you did and the work you're doing whether that means every day or multiple times throughout the day if the subject matter changes in a logical way.
 
 Last item for the day -- remember

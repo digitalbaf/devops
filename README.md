@@ -53,3 +53,24 @@ where do your sshkeys live both public and private
 i did document this with a screenshot
 private - /home/ofcs/.ssh/id_ed25519
 public - /home/ofcs/.ssh/id_ed25519.pub
+
+committing to github --
+first I had to make sure that github knew who I was, especially since I initially configured all of this from root
+git config --global user.name "Your Real Name"
+git config --global user.email "your_github_email@example.com"
+
+confirm
+git config --global --list
+
+committing
+git add .
+git commit -m "Name of the commit itself"
+
+creating and using a branch
+git branch to see what branch I'm currently in
+
+git checkout -b [new branch name]
+
+git branch to confirm successful creation
+
+

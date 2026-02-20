@@ -87,3 +87,9 @@ confirm changes
 git log --oneline --graph
 
 DO THIS EVERY TIME there is a clear separation between the work you did and the work you're doing whether that means every day or multiple times throughout the day if the subject matter changes in a logical way.
+
+Last item for the day -- remember
+git commit is committing the change to the LOCAL repository for the branch you select
+git push is pushing those commits from your LOCAL repository up to github.com
+
+don't forget to do both!
